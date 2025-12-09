@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GlowUp Cosmetics</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;padding:0;color:#333;background:#fff;}
+    header{background:linear-gradient(90deg,#ff9ab3,#d89cf6);color:#fff;padding:28px 18px;text-align:center;}
+    .container{max-width:980px;margin:24px auto;padding:0 16px;}
+    .hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap;}
+    .hero img{max-width:320px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.12);}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;background:#ff6b9a;color:#fff;text-decoration:none;margin-top:8px;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:18px;}
+    .card{border:1px solid #eee;border-radius:10px;padding:12px;background:#faf8ff;}
+    footer{text-align:center;padding:16px 8px;color:#666;font-size:14px;border-top:1px solid #f0eaf8;margin-top:28px;}
+    .small{font-size:14px;color:#555;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GlowUp Cosmetics</h1>
+    <p class="small">Premium makeup &amp; beauty essentials — for your everyday glow ✨</p>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h2>Welcome to GlowUp</h2>
+        <p>Discover face, eye and lip products curated to enhance your natural beauty. Explore foundations, blushes, eyeliners, lipsticks and more.</p>
+        <a class="btn" href="#products">Explore Products</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=600&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="makeup flatlay">
+    </section>
+
+    <section id="products">
+      <h3>Our Product Categories</h3>
+      <div class="grid">
+        <div class="card">
+          <h4>Face Makeup</h4>
+          <ul>
+            <li>Primer</li>
+            <li>Foundation</li>
+            <li>Concealer</li>
+            <li>Compact Powder</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Eye Makeup</h4>
+          <ul>
+            <li>Eyeliner</li>
+            <li>Mascara</li>
+            <li>Eyeshadow Palettes</li>
+            <li>Kajal</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>Lip Makeup</h4>
+          <ul>
+            <li>Matte Lipstick</li>
+            <li>Gloss</li>
+            <li>Lip Balm</li>
+            <li>Lip Liner</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:20px;">
+      <h3>About GlowUp</h3>
+      <p>GlowUp Cosmetics brings you skin-friendly, trendy and affordable makeup ranges. Our mission is to make beauty accessible and fun for everyone.</p>
+    </section>
+
+    <section id="contact" style="margin-top:20px;">
+      <h3>Contact Us</h3>
+      <p>Email: <a href="mailto:glowupcosmetics@gmail.com">glowupcosmetics@gmail.com</a></p>
+      <p class="small">Location: Mumbai, India</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© GlowUp Cosmetics — Made for Assignment</p>
+  </footer>
+</body>
+</html>
